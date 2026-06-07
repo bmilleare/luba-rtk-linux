@@ -15,6 +15,12 @@ the firmware image is altered.**
 > LUBA 1 RTK base station from firmware **`1.0.0.54` → `1.1.0.87`** — the vendor
 > tool's own post-write verification reported success.
 
+> ⚠️ **Compatible hardware: the RTK base station that shipped with the LUBA 1 only.**
+> This tool, and the bundled firmware image, target the **LUBA 1** RTK reference
+> station. It is **not** for the LUBA 2 / LUBA 2 series, Yuka, Luba mini, or any
+> other Mammotion RTK. Do not run it against a different model — wrong firmware
+> can brick the unit.
+
 ---
 
 ## ⚠️ Read this first (brick risk)
