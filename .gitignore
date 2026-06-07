@@ -1,0 +1,15 @@
+# Python virtual environment (do not commit — recreate with requirements.txt)
+.venv/
+
+# Generated at runtime by run.py (the no-op pnputil driver-install shim)
+.shim-bin/
+
+# Python bytecode caches for our own run.py / probe.py.
+# NOTE: this intentionally does NOT ignore *.pyc — the vendor program bytecode
+# (client/, qttoy/, msgbus/, LubaBaseStationUpgrade.pyc) is tracked on purpose.
+__pycache__/
+
+# OS / editor cruft
+.DS_Store
+*.swp
+*~
